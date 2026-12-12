@@ -12,8 +12,8 @@ This project is for educational and personal use only. Do not use it for commerc
 
 - 本项目**不支持**下载 VIP 专属、付费专辑及任何受版权保护的内容
 - This project **does not** support downloading VIP-exclusive, paid albums, or any copyrighted content.
-- 对于 VIP 内容，API 仅返回 30 秒试听片段
-- For VIP content, the API only returns a 30-second preview.
+- 对于 VIP 内容，API 仅返回 45 秒试听片段
+- For VIP content, the API only returns a 45-second preview.
 - 下载内容请于 24 小时内删除
 - Please delete downloaded content within 24 hours.
 - 请遵守当地法律法规及平台用户协议
