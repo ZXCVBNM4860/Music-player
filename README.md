@@ -4,22 +4,9 @@
 
 A NetEase Cloud Music downloader and player built with PyQt6 and NeteaseCloudMusicApi Enhanced.
 
-## 免责声明 / Disclaimer
-
 本项目仅供学习交流使用，请勿用于商业用途。
 
 This project is for educational and personal use only. Do not use it for commercial purposes.
-
-- 本项目**不支持**下载 VIP 专属、付费专辑及任何受版权保护的内容
-- This project **does not** support downloading VIP-exclusive, paid albums, or any copyrighted content.
-- 对于 VIP 内容，API 仅返回 30 秒试听片段
-- For VIP content, the API only returns a 30-second preview.
-- 下载内容请于 24 小时内删除
-- Please delete downloaded content within 24 hours.
-- 请遵守当地法律法规及平台用户协议
-- Please comply with local laws and platform terms of service.
-- 使用本项目产生的任何法律责任由用户自行承担
-- Users bear all legal responsibility arising from the use of this project.
 
 ## 功能 / Features
 
