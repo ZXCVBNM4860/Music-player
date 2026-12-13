@@ -207,3 +207,7 @@ SMTC requires an extra bridge DLL. The bundled `打包.bat` compiles `smtc_bridg
 ## 许可证 / License
 
 MIT
+
+
+NeteaseCloudMusicApi Enhanced 也炸了😡😡😡，等有新API我再维护😡😡😡
+NeteaseCloudMusicApi Enhanced is gone too 😡😡😡. Once there's a new API, I'll maintain it again 😡😡😡
