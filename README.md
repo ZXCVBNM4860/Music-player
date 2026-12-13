@@ -12,8 +12,8 @@ This project is for educational and personal use only. Do not use it for commerc
 
 - 本项目**不支持**下载 VIP 专属、付费专辑及任何受版权保护的内容
 - This project **does not** support downloading VIP-exclusive, paid albums, or any copyrighted content.
-- 对于 VIP 内容，API 仅返回 45 秒试听片段
-- For VIP content, the API only returns a 45-second preview.
+- 对于 VIP 内容，API 仅返回 30 秒试听片段
+- For VIP content, the API only returns a 30-second preview.
 - 下载内容请于 24 小时内删除
 - Please delete downloaded content within 24 hours.
 - 请遵守当地法律法规及平台用户协议
@@ -31,8 +31,8 @@ This project is for educational and personal use only. Do not use it for commerc
 - **Playlist browsing** — View full track list, preview or download individually
 - **本地下载** — 单曲、歌单、MV 下载，可选 MP3（128k/192k/320k）或 FLAC
 - **Local download** — Download songs, playlists and MVs in MP3 (128k/192k/320k) or FLAC
-- **试听版检测** — 时长低于 30 秒的文件自动移至 `rejected_trial/` 而非删除
-- **Trial detection** — Files shorter than 30s are moved to `rejected_trial/` instead of being deleted
+- **试听版检测** — 时长低于 45 秒的文件自动移至 `rejected_trial/` 而非删除
+- **Trial detection** — Files shorter than 45s are moved to `rejected_trial/` instead of being deleted
 
 ### 本地播放器 / Local Player
 
